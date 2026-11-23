@@ -1,6 +1,6 @@
 # MiniCPM5-2B on a GTX 1080: from 33 to 83 tokens/s
 
-By **Adrian Ciprian Iancu** · [GitHub](https://github.com/ArtyomITA) · [Hugging Face](https://huggingface.co/adriandj3) · [LinkedIn](https://www.linkedin.com/in/adrian-ciprian-iancu-a2a477391)
+By **Adrian Ciprian Iancu** · [GitHub](https://github.com/ArtyomITA) · [Hugging Face](https://huggingface.co/adriandj3) · [LinkedIn](https://www.linkedin.com/in/adrian-ciprian-iancu-a2a477391) · [site](https://artyomita.github.io/)
 
 How the local assistant [Vergilius](https://github.com/ArtyomITA/vergilius) got **2.5x faster decode** on an
 eight-year-old Pascal card, measured on replays of real agent turns, with a quality check on every step that
