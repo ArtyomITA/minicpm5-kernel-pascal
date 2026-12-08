@@ -1,6 +1,6 @@
 # Local LLMs on a GTX 1080 (Pascal, sm_61): what helps and what does not
 
-By **Adrian Ciprian Iancu**. Notes from about two months of A/B tests on my own GTX 1080 (8 GB, PCIe x8 gen3) with llama.cpp, on Windows 11 (CUDA 12.4) and on Pop!_OS (CUDA 12). Numbers are medians of alternated runs (A-B-B-A). Kernel and build changes were kept only with identical output (same perplexity, same greedy tokens).
+By **Adrian Ciprian Iancu**. Notes from about two months of A/B tests on my own GTX 1080 (8 GB, PCIe 3.0 x16) with llama.cpp, on Windows 11 (CUDA 12.4) and on Pop!_OS (CUDA 12). Numbers are medians of alternated runs (A-B-B-A). Kernel and build changes were kept only with identical output (same perplexity, same greedy tokens).
 
 ## Worth doing
 
